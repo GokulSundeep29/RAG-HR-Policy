@@ -1,0 +1,9 @@
+Chunk ID: tmp9pvpo4i7#5
+Source: /var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf
+Type: section
+Text Length: 233 characters
+--------------------------------------------------------------------------------
+
+5. Code of Conduct
+
+Employees must adhere to the company's Ethics and Confidentiality Policy. Workplace harassment, discrimination, or retaliation will not be tolerated. Violations may result in disciplinary action up to termination.

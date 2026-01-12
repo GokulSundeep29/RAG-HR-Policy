@@ -1,0 +1,9 @@
+{"question": "How many PTO days per year does an employee with 0-2 years of service accrue?", "expected_answer": "Employees with 0–2 years of service accrue 18 days of PTO annually."}
+
+{"question": "What is the maximum amount of PTO hours an employee can carry over into the next calendar year?", "expected_answer": "Employees may carry over up to 40 hours of unused PTO into the next calendar year."}
+
+{"question": "How many days per week are employees allowed to work remotely?", "expected_answer": "Employees may work remotely up to three days per week with manager approval."}
+
+{"question": "What laptop policy applies to employees working remotely?", "expected_answer": "Employees are provided with a company-owned laptop and must use a VPN."}
+
+{"question": "How many days of bereavement leave are employees entitled to per event?", "expected_answer": "All employees are entitled to 3 days of bereavement leave per event."}

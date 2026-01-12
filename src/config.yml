@@ -1,0 +1,38 @@
+# Model configurations
+models:
+  embedding: "text-embedding-3-small"  # OpenAI embedding model
+  llm: "gpt-4o-mini"  # OpenAI LLM model
+  reranker: "cross-encoder/ms-marco-MiniLM-L-6-v2"  # Sentence transformers reranker
+
+# Retrieval parameters
+retrieval:
+  k: 10 
+  rerank_k: 5  
+  hybrid_alpha: 0.5  
+
+# Token budgets
+budgets:
+  max_prompt_tokens: 4000
+  max_completion_tokens: 1000
+  max_context_tokens: 3000
+
+# Chunking parameters
+chunking:
+  chunk_size: 512
+  chunk_overlap: 50
+  separator: "\n\n"
+
+# Vector store configuration
+vector_store:
+  type: "faiss"  
+  path: "./data/vector_db"
+
+# Chunks storage configuration
+chunks:
+  path: "./data/chunks"
+
+# API configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  max_file_size_mb: 50

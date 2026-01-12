@@ -1,0 +1,47 @@
+{
+  "total_chunks": 6,
+  "chunks": [
+    {
+      "chunk_id": "tmp9pvpo4i7#0",
+      "source": "/var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf",
+      "type": "section",
+      "text_length": 122,
+      "filename": "tmp9pvpo4i7_0.txt"
+    },
+    {
+      "chunk_id": "tmp9pvpo4i7#1",
+      "source": "/var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf",
+      "type": "section",
+      "text_length": 660,
+      "filename": "tmp9pvpo4i7_1.txt"
+    },
+    {
+      "chunk_id": "tmp9pvpo4i7#2",
+      "source": "/var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf",
+      "type": "section",
+      "text_length": 495,
+      "filename": "tmp9pvpo4i7_2.txt"
+    },
+    {
+      "chunk_id": "tmp9pvpo4i7#3",
+      "source": "/var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf",
+      "type": "section",
+      "text_length": 271,
+      "filename": "tmp9pvpo4i7_3.txt"
+    },
+    {
+      "chunk_id": "tmp9pvpo4i7#4",
+      "source": "/var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf",
+      "type": "section",
+      "text_length": 298,
+      "filename": "tmp9pvpo4i7_4.txt"
+    },
+    {
+      "chunk_id": "tmp9pvpo4i7#5",
+      "source": "/var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf",
+      "type": "section",
+      "text_length": 233,
+      "filename": "tmp9pvpo4i7_5.txt"
+    }
+  ]
+}

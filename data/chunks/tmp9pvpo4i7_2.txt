@@ -1,0 +1,13 @@
+Chunk ID: tmp9pvpo4i7#2
+Source: /var/folders/tp/sxh28zqx32v44fzqws466pbh0000gn/T/tmp9pvpo4i7.pdf
+Type: section
+Text Length: 495 characters
+--------------------------------------------------------------------------------
+
+2. Remote Work Policy
+
+Employees may work remotely up to three days per week, with manager approval. All remote work arrangements must comply with data-security standards. The company reserves the right to modify or terminate remote work privileges at any time.
+
+Approved Remote Work Equipment
+
+Equipment Provided by Company Notes Laptop Yes Company-owned, must use VPN Monitor Optional Max reimbursement $150 Headset Yes Noise-cancelling preferred Internet Reimbursement Partial Up to $50/month
